@@ -1,0 +1,14 @@
+{
+  "name": "auth-vault",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "@nomiclabs/hardhat-ethers": "2.2.3",
+    "@nomiclabs/hardhat-waffle": "^2.0.6",
+    "@openzeppelin/contracts": "^5.4.0",
+    "chai": "^6.2.2",
+    "ethereum-waffle": "^4.0.10",
+    "ethers": "5.7.2",
+    "hardhat": "2.22.1"
+  }
+}
